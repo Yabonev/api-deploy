@@ -1,0 +1,26 @@
+> ../text-to-sfx and ../whisper-align-api - these two folder contain python api, I want you to create an extremely simple UI that let's me monitor, start and stop them
+
+> make it so when this runs the UIopens up
+
+> send a few requests to the two apis, chekc if they return value
+
+> I want to have a folder with examples, each folder should have 1 file per api endpoint and it should show how to send a request, and handle the response, you can check the apis themselves for examples as well
+
+> continue?
+
+> how did you test
+
+> these are the ones I especially want to test, you can generate text, you use afplay to generate the sound, you can do a simple bird chirping rpompt for the sfx, you can test it all, write test cases in markdown with steps
+
+> play the birds, show me the alignment json
+
+> you cabnnot run alignment on sound effect, you need voice to read text
+
+> alright, the sfx bird chirping should work tho, test again, maybe you tested wrong, parse the repo, see how to use it
+
+> use your code to start and stop the api
+
+> turn all examples into something like tutorial, add comments, explain what is used and why, the goal is to have LLMparse those files to learn how to query those APIs
+
+> push changes 
+
